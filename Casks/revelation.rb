@@ -1,6 +1,6 @@
 cask "revelation" do
-  version "0.4.11"
-  sha256 "f84d9be2c3f3c4846c5efc11497e43b8c5a2a042f1c440a87ee2ec072fac8347"
+  version "0.4.12"
+  sha256 "21616d2152e5bcc0dee2d553a29eae5b8057e6ec30bcfca1da2b0fb3cb101d50"
 
   url "https://github.com/BnS2/revelation-presenter/releases/download/v#{version}/Revelation_#{version}_aarch64.dmg"
   name "Revelation"
